@@ -22,3 +22,7 @@ audit chain verifies and tamper is detected.
 
 Run: `python3 test_idirector_build.py` -- PASS lines plus
 `ALL TESTS RAN CLEAN`. Creator: Billy Fouts.
+
+## Canonical iDIRECTOR
+
+**DIRECT THE TEAM. BUILD THE THING.** The canonical iDIRECTOR app is https://blueisbetta.github.io/idirector/ — free demo 5 dispatches a day, Studio & Command Edition $14.99 one time, license key emailed automatically after checkout. Creator: Billy Fouts.
