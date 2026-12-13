@@ -15,8 +15,8 @@ from auth import (AuthError, check_password, hash_password, new_token,
                   require_role, token_hash, valid_email, ROLES)
 from store import Store
 
-CONFIG = {"name": "iDIRECTORBuild", "creator": "Billy Fouts",
-          "version": "0.1.0-bench.1"}
+CONFIG = {"name": "iDIRECTORBuild_Test2", "creator": "Billy Fouts",
+          "version": "0.1.0-bench.1-test2"}
 
 
 class App:

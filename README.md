@@ -6,7 +6,7 @@ head-to-head on the same briefs, budgets, and gates as the
 Replit-territory original. No better-than claim is made until
 the pre-registered head-to-head criteria all pass.
 
-Entry: `idirector_build.py`. Auth in `auth.py` (salted PBKDF2
+Entry: `idirector_build.py`. Auth in `auth.py` (salted iterated HMAC-SHA256 (browser-safe)
 password hashes, hashed session tokens), persistence and CRUD
 in `store.py` (browser-safe atomic JSON persistence,
 exact-match lookups; no native DB module, Pyodide-safe), hash-chained

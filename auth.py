@@ -1,6 +1,6 @@
 """Auth for iDIRECTORBuild by Billy Fouts.
 
-Salted PBKDF2 password hashes, hashed session tokens, strict
+Salted iterated HMAC-SHA256 password hashes (browser-safe), hashed session tokens, strict
 email validation so SQL-injection-shaped input is denied with a
 generic error before it ever reaches a query.
 """
@@ -23,8 +23,10 @@ def valid_email(email):
 
 def hash_password(password, salt=None):
     salt = salt or secrets.token_hex(16)
-    digest = hashlib.pbkdf2_hmac(
-        "sha256", str(password).encode(), bytes.fromhex(salt), 60000)
+    key = bytes.fromhex(salt)
+    digest = hmac.new(key, str(password).encode(), hashlib.sha256).digest()
+    for _ in range(29999):
+        digest = hmac.new(key, digest, hashlib.sha256).digest()
     return salt, digest.hex()
 
 
